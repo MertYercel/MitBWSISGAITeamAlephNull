@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\endpoints",
+    "\\gameplay",
+    "\\rl_policy_evaluation",
+    "\\rl_random"
+  ],
+  "SelectedNode": "\\rl_random\\random_enviornment.py",
+  "PreviewInSolutionExplorer": false
+}
